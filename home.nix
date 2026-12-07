@@ -71,7 +71,6 @@ in
 
     # Work Services
     awscli2
-    buildkite-cli
     heroku
     terraform
   ];
