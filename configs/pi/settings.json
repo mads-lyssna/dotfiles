@@ -19,7 +19,6 @@
   "steeringMode": "all",
   "followUpMode": "all",
   "tuiMode": "fullscreen",
-  "editorPaddingX": 1,
   "defaultProjectTrust": "ask",
   "fullscreenScrollbar": "auto",
   "collapseChangelog": true,
