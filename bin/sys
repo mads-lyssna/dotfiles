@@ -111,7 +111,7 @@ finish() {
 }
 
 reconcile_apps() {
-  quiet_step "Reconciling Brewfile" brew bundle install --quiet --force-cleanup --force --zap --file="$BREWFILE"
+  quiet_step "Reconciling Brewfile" brew bundle install --quiet --force-cleanup --zap --file="$BREWFILE"
 }
 
 apply_home_manager() {

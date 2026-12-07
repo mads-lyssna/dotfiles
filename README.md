@@ -114,6 +114,8 @@ This removes stale Homebrew artifacts and then optimises the Nix store.
 - Both sync and update accept `--shell --apps` together.
 - `sys cleanup` reclaims disk space without updating dependencies.
 
+App reconciliation uninstalls Homebrew packages absent from the Brewfile without prompting and removes the local data listed by each removed cask’s zap rules. It does not force installation over conflicts.
+
 To roll back Home Manager without updating inputs:
 
 ```bash
