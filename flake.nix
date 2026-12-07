@@ -7,10 +7,6 @@
       url = "github:nix-community/home-manager/master";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    hunk = {
-      url = "github:modem-dev/hunk";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     agents = {
       url = "github:mads-lyssna/agents";
       flake = false;
@@ -25,7 +21,6 @@
     {
       nixpkgs,
       home-manager,
-      hunk,
       agents,
       catppuccin,
       ...
@@ -44,7 +39,6 @@
         modules = [
           ./home.nix
           catppuccin.homeModules.catppuccin
-          hunk.homeManagerModules.default
         ];
         extraSpecialArgs = {
           homeDirectory = "/Users/madeleine.ostoja";

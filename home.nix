@@ -58,7 +58,6 @@ in
     fd
     fzf
     dust
-    mprocs
     _1password-cli
     sysCommand
 
@@ -98,7 +97,9 @@ in
     ".config/zed/keymap.json".source = mkLink "configs/zed/keymap.json";
 
     # macOS apps
-    ".config/otty".source = mkLink "configs/otty";
+    ".config/rex/init.lua".source = mkLink "configs/rex.lua";
+    ".config/rex/themes/catppuccin-${config.catppuccin.flavor}.conf".source =
+      "${config.catppuccin.sources.ghostty}/catppuccin-${config.catppuccin.flavor}.conf";
     ".hammerspoon/init.lua".source = mkLink "configs/hammerspoon.lua";
   };
 }

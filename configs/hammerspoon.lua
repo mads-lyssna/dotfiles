@@ -1,7 +1,7 @@
 local hyper = { "cmd", "ctrl", "alt", "shift" }
 
 local apps = {
-  t = "io.appmakes.otty",
+  t = "com.superlogical.rex",
   a = "com.openai.codex",
   x = "dev.zed.Zed",
   b = "net.imput.helium",

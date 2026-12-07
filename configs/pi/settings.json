@@ -1,6 +1,6 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.8.0",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-sol",
   "defaultThinkingLevel": "high",
@@ -19,6 +19,7 @@
   "steeringMode": "all",
   "followUpMode": "all",
   "tuiMode": "fullscreen",
+  "editorPaddingX": 1,
   "defaultProjectTrust": "ask",
   "fullscreenScrollbar": "auto",
   "collapseChangelog": true,
@@ -27,7 +28,6 @@
   "terminal": {
     "showTerminalProgress": true
   },
-  "showCacheMissNotices": true,
   "theme": "catppuccin-macchiato",
   "packages": [
     "git:github.com/madeleineostoja/pipkin",
@@ -45,6 +45,12 @@
   },
   "deviceId": "fdd11d20-bc63-4359-9043-57c0c7c07462",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.69.4"
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.0"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
   }
 }

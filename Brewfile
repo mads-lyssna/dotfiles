@@ -10,7 +10,9 @@ cask "figma"
 cask "chatgpt"
 
 # Development
-cask "otty"
+tap "stablyai/orca", trusted: true
+cask "stablyai/orca/orca"
+cask "rex-app"
 cask "zed"
 
 # Utilities
@@ -23,5 +25,7 @@ cask "pearcleaner"
 cask "keka"
 
 # CLI tools (unavailable elsewhere)
-tap "datadog-labs/pack"
+tap "datadog-labs/pack", trusted: true
 brew "datadog-labs/pack/pup"
+tap "deepanshumishraa/tap"
+brew "deepanshumishraa/tap/leaf", trusted: true
