@@ -160,13 +160,13 @@ Databases, queues, and other stateful development services are not host installs
 
 ## Linting and recovery
 
-The repository hook calls the same checks available manually:
+Run the repository checks manually:
 
 ```bash
 ./scripts/lint.sh
 ```
 
-It checks Nix formatting and evaluation, Bash syntax and ShellCheck, strict JSON, plist validity, and trailing whitespace. Bootstrap configures `core.hooksPath` to `.githooks`.
+It checks Nix formatting and evaluation, Bash syntax and ShellCheck, strict JSON, plist validity, and trailing whitespace. If an older bootstrap set this clone’s `core.hooksPath` to `.githooks`, run `git config --local --unset core.hooksPath` to restore Git’s normal hook lookup.
 
 Useful verification and recovery commands:
 

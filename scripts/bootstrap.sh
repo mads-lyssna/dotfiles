@@ -45,12 +45,9 @@ export PATH="$HOME/.nix-profile/bin:$PATH"
 )
 "$REPO_DIR/scripts/defaults.sh"
 
-git -C "$REPO_DIR" config core.hooksPath .githooks
-chmod +x "$REPO_DIR/.githooks/pre-commit"
-
+# Home Manager configures Git to use gh for GitHub credentials.
 if ! gh auth status --hostname github.com >/dev/null 2>&1; then
   gh auth login --hostname github.com --git-protocol https --web
 fi
-gh auth setup-git
 
 printf 'Bootstrap complete. Finish the GUI setup in README.md.\n'
