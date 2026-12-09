@@ -81,14 +81,12 @@ To migrate an existing Nix installation, run `sys sync --shell`. This removes th
 Home Manager links `configs/rex.lua` directly to `~/.config/rex/init.lua`. Run `rex config reload` after editing the shortcuts. If `~/.config/rex/init.lua` is an existing regular file, move it aside before applying Home Manager and copy any custom settings you want to keep into `configs/rex.lua`. The Mac client stores appearance and input settings separately from the Lua config:
 
 1. In **Settings → Interface → Appearance**, set **Color scheme** to **Dark**. Under **Settings → Themes → Import Theme**, import `~/.config/rex/themes/catppuccin-macchiato.conf`. Home Manager supplies the upstream Catppuccin Ghostty palette for the configured flavor; Rex supports that format directly. Import it again if the upstream colors change.
-2. Under **Settings → Terminal → Typography**, select **MonaspiceNe Nerd Font** at **15 pt**. Turn on **Ligatures** under **Advanced Font Settings**. Under **Keyboard**, set **Option key** to send Alt on the left only. Under **Cursor**, set **Blink speed** to **Normal**.
+2. Under **Settings → Terminal → Typography**, select **Monaspace Neon** at **14.5 pt**. Turn off **Ligatures** under **Advanced Font Settings**. Under **Keyboard**, set **Option key** to send Alt on the left only. Under **Cursor**, set **Blink speed** to **Normal**. Under **Settings → Interface → Pane Padding**, set **Fill Padding with Program Colors** to **Off**.
 3. Under **Settings → General → Startup**, enable **Show a window when Rex opens**. For finish notifications without shell alerts, turn off **Terminal notifications** and **Play sounds**, then enable system notifications for **Done** under **Notifications → Program Activity**.
 
 Pi has native program status and session resume support in Rex; it does not need an extension. Use **Notifications → Program Activity** to control Pi’s tab indicators and alerts.
 
-The Brewfile installs [Leaf](https://github.com/DeepanshuMishraa/leaf). After applying Home Manager, run `leaf rex install` if you want its command-palette actions. Leaf writes a managed block directly to `configs/rex.lua` through the symlink. That block includes absolute paths and can change as you open documents. Run `leaf rex install` on each Mac that uses the palette actions to generate paths for that machine.
-
-For Cmd-click Markdown previews beside the current Rex pane, run `leaf rex links on`. This does not require the palette actions. It makes Leaf the macOS default Markdown opener; `leaf rex links off` restores your previous default.
+If you previously enabled Leaf as the default Markdown opener, run `leaf rex links off` to restore the previous opener before `sys sync --apps` removes Leaf.
 
 If replacing Otty on an existing machine, run these commands from another terminal. Install Rex and apply Home Manager before removing Otty:
 
