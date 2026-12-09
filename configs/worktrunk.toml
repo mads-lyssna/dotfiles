@@ -1,1 +1,4 @@
 worktree-path = "{{ repo_path }}/../{{ repo }}.{{ ((branch | sanitize | split('-'))[:2]) | join('-') }}-{{ branch | hash }}"
+
+[projects."github.com/wearelyssna/hub".pre-remove]
+stop-devenv = "if [ -L .devenv/run ]; then devenv --no-tui tasks run lyssna:cleanup; fi"
