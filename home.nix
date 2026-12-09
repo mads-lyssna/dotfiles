@@ -91,6 +91,9 @@ in
     ".pi/agent/keybindings.json".source = mkLink "configs/pi/keybindings.json";
     ".pi/agent/mcp.json".source = mkLink "configs/pi/mcp.json";
     ".pi/agent/pipkin/config.json".source = mkLink "configs/pi/pipkin.json";
+    ".pi/agent/extensions/subagent/config.json".source = mkLink "configs/pi/subagent.json";
+    ".pi/agent/agents/explore.md".source = mkLink "configs/pi/agents/explore.md";
+    ".pi/agent/agents/review.md".source = mkLink "configs/pi/agents/review.md";
 
     # Zed
     ".config/zed/settings.json".source = mkLink "configs/zed/settings.json";

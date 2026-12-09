@@ -65,6 +65,15 @@ This updates and reconciles Homebrew applications, updates all Nix inputs, appli
 
 Pi is installed through mise as `npm:@earendil-works/pi-coding-agent`, using mise-managed Node rather than a Nix-bundled runtime. `sys update --shell` upgrades it with the other mise tools. Run `pi update --extensions` separately to update installed Pi extensions.
 
+Explore and Review run through `pi-subagents`. To migrate an existing installation, run these commands from a regular terminal, then restart Pi:
+
+```bash
+home-manager switch --flake "path:$HOME/dotfiles"
+pi update --extensions
+```
+
+Home Manager links the agent definitions. Updating extensions removes Pipkin’s old agent tools and `/implement`; Pipkin remains installed for its other tools. Use `/subagents-fleet` to inspect runs. Explore and Review exclude the direct edit and write tools, but do not have the old Pipkin workers’ repository-read-only sandbox.
+
 To migrate an existing Nix installation, run `sys sync --shell`. This removes the Home Manager package and installs Pi through mise. Open a new shell afterward. Configuration, credentials, sessions, and extensions in `~/.pi/agent/` are preserved.
 
 ### Rex
