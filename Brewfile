@@ -12,6 +12,7 @@ cask "chatgpt"
 # Development
 tap "stablyai/orca", trusted: true
 cask "stablyai/orca/orca"
+cask "t3-code"
 cask "rex-app"
 cask "zed"
 
