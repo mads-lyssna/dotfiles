@@ -63,7 +63,7 @@ This updates and reconciles Homebrew applications, updates all Nix inputs, appli
 
 ### Pi
 
-Pi is installed through mise as `npm:@earendil-works/pi-coding-agent`, using mise-managed Node rather than a Nix-bundled runtime. `sys update --shell` upgrades it with the other mise tools. Run `pi update --extensions` separately to update installed Pi extensions.
+Pi is installed through mise as `npm:@earendil-works/pi-coding-agent`, using mise-managed Node rather than a Nix-bundled runtime. Run `pi update` to upgrade only Pi through mise, or `sys update --shell` to upgrade it with the other mise tools. Run `pi update --extensions` separately to update installed Pi extensions.
 
 Explore and Review run through `pi-subagents`. To migrate an existing installation, run these commands from a regular terminal, then restart Pi:
 
